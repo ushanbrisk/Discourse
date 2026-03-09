@@ -1,0 +1,48 @@
+# Discourse 站点设置
+# 在管理后台导入此配置
+
+title: Discussion
+description: 技术交流社区
+logo_url: /uploads/default/original/1X/xxxxxx.png
+default_locale: zh_CN
+
+# 用户设置
+allow_signups: true
+email_editable: true
+default_trust_level: 0
+min_trust_level_to_allow_invite: 2
+
+# 内容设置
+max_post_length: 32000
+max_seen_reviewable: 100
+allow_uncategorized_topics: false
+
+# 上传设置
+max_upload_size_kb: 10240
+authorized_extensions: "*"
+enable_attachments: true
+
+# 邮件设置
+enable_newsletter: true
+email_in: true
+email_in_disabled: false
+
+# 安全设置
+force_https: false
+hide_user_profiles_from_public: false
+logout_redirect: ""
+
+# 主题设置
+themeable: true
+default_theme_id: default
+
+# 搜索设置
+search_priority_in_category: true
+search_enabled: true
+
+# API 设置
+api_key_rotations: 3
+
+# 速率限制
+rate_limit_create_topic: 5
+rate_limit_reply: 5
